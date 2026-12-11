@@ -1,0 +1,194 @@
+[
+  {
+    "instrument": "BTC-USDT",
+    "timeframe": "15M",
+    "candles_count": 99,
+    "price": 48151.4,
+    "rsi14": 46.64,
+    "rsi_state": "Нейтральный",
+    "ema20": 48228.063551,
+    "ema50": 48507.193886,
+    "trend": "Нисходящий",
+    "macd": {
+      "macd": -36.199664,
+      "signal": -70.226551,
+      "histogram": 34.026887
+    }
+  },
+  {
+    "instrument": "BTC-USDT",
+    "timeframe": "1H",
+    "candles_count": 99,
+    "price": 48150.0,
+    "rsi14": 42.26,
+    "rsi_state": "Нейтральный",
+    "ema20": 48655.347101,
+    "ema50": 48487.06967,
+    "trend": "Смешанный",
+    "macd": {
+      "macd": -250.23005,
+      "signal": -82.591654,
+      "histogram": -167.638396
+    }
+  },
+  {
+    "instrument": "BTC-USDT",
+    "timeframe": "4H",
+    "candles_count": 99,
+    "price": 48243.3,
+    "rsi14": 48.61,
+    "rsi_state": "Нейтральный",
+    "ema20": 48371.979503,
+    "ema50": 49956.752773,
+    "trend": "Нисходящий",
+    "macd": {
+      "macd": 123.32214,
+      "signal": -136.414635,
+      "histogram": 259.736774
+    }
+  },
+  {
+    "instrument": "BTC-USDT",
+    "timeframe": "1D",
+    "candles_count": 99,
+    "price": 50578.2,
+    "rsi14": 37.75,
+    "rsi_state": "Нейтральный",
+    "ema20": 55544.448809,
+    "ema50": 64187.124928,
+    "trend": "Нисходящий",
+    "macd": {
+      "macd": -5638.721913,
+      "signal": -5182.496214,
+      "histogram": -456.225699
+    }
+  },
+  {
+    "instrument": "ETH-USDT",
+    "timeframe": "15M",
+    "candles_count": 99,
+    "price": 1470.81,
+    "rsi14": 47.24,
+    "rsi_state": "Нейтральный",
+    "ema20": 1472.158653,
+    "ema50": 1476.104843,
+    "trend": "Нисходящий",
+    "macd": {
+      "macd": -0.520891,
+      "signal": -0.898042,
+      "histogram": 0.377152
+    }
+  },
+  {
+    "instrument": "ETH-USDT",
+    "timeframe": "1H",
+    "candles_count": 99,
+    "price": 1470.56,
+    "rsi14": 48.03,
+    "rsi_state": "Нейтральный",
+    "ema20": 1476.117906,
+    "ema50": 1467.835246,
+    "trend": "Смешанный",
+    "macd": {
+      "macd": -0.265032,
+      "signal": 3.18614,
+      "histogram": -3.451171
+    }
+  },
+  {
+    "instrument": "ETH-USDT",
+    "timeframe": "4H",
+    "candles_count": 99,
+    "price": 1472.83,
+    "rsi14": 50.72,
+    "rsi_state": "Нейтральный",
+    "ema20": 1465.950025,
+    "ema50": 1496.1292,
+    "trend": "Смешанный",
+    "macd": {
+      "macd": 2.911445,
+      "signal": -4.757586,
+      "histogram": 7.66903
+    }
+  },
+  {
+    "instrument": "ETH-USDT",
+    "timeframe": "1D",
+    "candles_count": 99,
+    "price": 1527.14,
+    "rsi14": 41.06,
+    "rsi_state": "Нейтральный",
+    "ema20": 1618.032189,
+    "ema50": 1872.677437,
+    "trend": "Нисходящий",
+    "macd": {
+      "macd": -137.06514,
+      "signal": -140.478414,
+      "histogram": 3.413274
+    }
+  },
+  {
+    "instrument": "SOL-USDT",
+    "timeframe": "15M",
+    "candles_count": 99,
+    "price": 60.25,
+    "rsi14": 52.68,
+    "rsi_state": "Нейтральный",
+    "ema20": 60.138875,
+    "ema50": 60.422337,
+    "trend": "Смешанный",
+    "macd": {
+      "macd": -0.010267,
+      "signal": -0.087304,
+      "histogram": 0.077037
+    }
+  },
+  {
+    "instrument": "SOL-USDT",
+    "timeframe": "1H",
+    "candles_count": 99,
+    "price": 60.2,
+    "rsi14": 44.71,
+    "rsi_state": "Нейтральный",
+    "ema20": 60.59327,
+    "ema50": 60.65895,
+    "trend": "Нисходящий",
+    "macd": {
+      "macd": -0.289865,
+      "signal": -0.134567,
+      "histogram": -0.155299
+    }
+  },
+  {
+    "instrument": "SOL-USDT",
+    "timeframe": "4H",
+    "candles_count": 99,
+    "price": 59.99,
+    "rsi14": 45.45,
+    "rsi_state": "Нейтральный",
+    "ema20": 60.783101,
+    "ema50": 62.64421,
+    "trend": "Нисходящий",
+    "macd": {
+      "macd": -0.283287,
+      "signal": -0.509661,
+      "histogram": 0.226375
+    }
+  },
+  {
+    "instrument": "SOL-USDT",
+    "timeframe": "1D",
+    "candles_count": 99,
+    "price": 62.81,
+    "rsi14": 40.42,
+    "rsi_state": "Нейтральный",
+    "ema20": 67.898581,
+    "ema50": 78.695962,
+    "trend": "Нисходящий",
+    "macd": {
+      "macd": -5.631597,
+      "signal": -5.555069,
+      "histogram": -0.076527
+    }
+  }
+]
